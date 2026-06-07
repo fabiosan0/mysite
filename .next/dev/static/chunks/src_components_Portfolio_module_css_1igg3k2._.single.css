@@ -1,0 +1,44 @@
+/* [project]/src/components/Portfolio.module.css [app-client] (css) */
+.Portfolio-module__uAcsSq__portfolio {
+  background-color: var(--bg-secondary);
+  text-align: center;
+  padding: 6rem 10%;
+}
+
+.Portfolio-module__uAcsSq__title {
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.Portfolio-module__uAcsSq__description {
+  color: var(--text-secondary);
+  margin-bottom: 4rem;
+  font-size: 1.125rem;
+}
+
+.Portfolio-module__uAcsSq__grid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  display: grid;
+}
+
+.Portfolio-module__uAcsSq__card {
+  aspect-ratio: 16 / 9;
+  background: var(--bg-tertiary);
+  border: 1px dashed var(--text-tertiary);
+  color: var(--text-tertiary);
+  border-radius: 16px;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+  transition: all .3s;
+  display: flex;
+}
+
+.Portfolio-module__uAcsSq__card:hover {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+  background: #ffffff0d;
+}
+
+/*# sourceMappingURL=src_components_Portfolio_module_css_1igg3k2._.single.css.map*/

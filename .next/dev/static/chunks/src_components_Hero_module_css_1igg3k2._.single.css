@@ -1,0 +1,83 @@
+/* [project]/src/components/Hero.module.css [app-client] (css) */
+.Hero-module__ZARIfG__hero {
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 4rem 10%;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.Hero-module__ZARIfG__hero:before {
+  content: "";
+  background: radial-gradient(circle, var(--accent-glow) 0%, transparent 60%);
+  z-index: 0;
+  border-radius: 50%;
+  width: 50vw;
+  height: 50vw;
+  animation: 8s ease-in-out infinite Hero-module__ZARIfG__pulse;
+  position: absolute;
+  top: -10%;
+  right: -10%;
+}
+
+@keyframes Hero-module__ZARIfG__pulse {
+  0% {
+    opacity: .5;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: .8;
+    transform: scale(1.1);
+  }
+
+  100% {
+    opacity: .5;
+    transform: scale(1);
+  }
+}
+
+.Hero-module__ZARIfG__content {
+  z-index: 1;
+  position: relative;
+}
+
+.Hero-module__ZARIfG__title {
+  letter-spacing: -.02em;
+  margin-bottom: 1rem;
+  font-size: clamp(3rem, 8vw, 6rem);
+}
+
+.Hero-module__ZARIfG__subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 300;
+}
+
+.Hero-module__ZARIfG__description {
+  max-width: 600px;
+  color: var(--text-tertiary);
+  margin-bottom: 3rem;
+  font-size: 1.125rem;
+}
+
+.Hero-module__ZARIfG__cta {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+  font-weight: 600;
+  transition: transform .2s, box-shadow .2s;
+  display: inline-block;
+}
+
+.Hero-module__ZARIfG__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px #ffffff1a;
+}
+
+/*# sourceMappingURL=src_components_Hero_module_css_1igg3k2._.single.css.map*/

@@ -1,0 +1,62 @@
+/* [project]/src/components/About.module.css [app-client] (css) */
+.About-module__vAULUW__about {
+  padding: 6rem 10%;
+  position: relative;
+}
+
+.About-module__vAULUW__title {
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+
+.About-module__vAULUW__grid {
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  display: grid;
+}
+
+@media (max-width: 768px) {
+  .About-module__vAULUW__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.About-module__vAULUW__text {
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+  line-height: 1.8;
+}
+
+.About-module__vAULUW__text p {
+  margin-bottom: 1.5rem;
+}
+
+.About-module__vAULUW__skillsTitle {
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.About-module__vAULUW__skillsList {
+  flex-wrap: wrap;
+  gap: 1rem;
+  display: flex;
+}
+
+.About-module__vAULUW__skillBadge {
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  background: #ffffff05;
+  border-radius: 20px;
+  padding: .5rem 1rem;
+  font-size: .875rem;
+  transition: all .3s;
+}
+
+.About-module__vAULUW__skillBadge:hover {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  border-color: var(--text-primary);
+}
+
+/*# sourceMappingURL=src_components_About_module_css_1igg3k2._.single.css.map*/

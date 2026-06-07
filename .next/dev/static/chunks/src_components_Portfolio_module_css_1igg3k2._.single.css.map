@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/components/Portfolio.module.css"],"sourcesContent":[".portfolio {\n  padding: 6rem 10%;\n  background-color: var(--bg-secondary);\n  text-align: center;\n}\n\n.title {\n  font-size: 2.5rem;\n  margin-bottom: 2rem;\n}\n\n.description {\n  color: var(--text-secondary);\n  margin-bottom: 4rem;\n  font-size: 1.125rem;\n}\n\n.grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n  gap: 2rem;\n}\n\n.card {\n  aspect-ratio: 16/9;\n  background: var(--bg-tertiary);\n  border: 1px dashed var(--text-tertiary);\n  border-radius: 16px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  color: var(--text-tertiary);\n  font-size: 1.25rem;\n  transition: all 0.3s ease;\n}\n\n.card:hover {\n  background: rgba(255, 255, 255, 0.05);\n  border-color: var(--accent-primary);\n  color: var(--text-primary);\n}\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;;AAKA;;;;;;AAMA;;;;;;AAMA;;;;;;;;;;;;;AAaA"}}]
+}

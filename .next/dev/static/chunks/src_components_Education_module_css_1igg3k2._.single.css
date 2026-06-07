@@ -1,0 +1,74 @@
+/* [project]/src/components/Education.module.css [app-client] (css) */
+.Education-module__JpHHoW__education {
+  padding: 6rem 10%;
+}
+
+.Education-module__JpHHoW__title {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+
+.Education-module__JpHHoW__grid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+  display: grid;
+}
+
+.Education-module__JpHHoW__card {
+  border: 1px solid var(--border-color);
+  background: #ffffff05;
+  border-radius: 16px;
+  padding: 2rem;
+  transition: all .3s;
+}
+
+.Education-module__JpHHoW__card:hover {
+  background: var(--glass-bg);
+  border-color: var(--accent-secondary);
+  box-shadow: 0 10px 30px #00000080;
+}
+
+.Education-module__JpHHoW__school {
+  color: var(--text-primary);
+  margin-bottom: .5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.Education-module__JpHHoW__degree {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.Education-module__JpHHoW__date {
+  color: var(--text-tertiary);
+  font-size: .875rem;
+}
+
+.Education-module__JpHHoW__certsTitle {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.Education-module__JpHHoW__certList {
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.Education-module__JpHHoW__certItem {
+  border-left: 4px solid var(--accent-primary);
+  background: #ffffff05;
+  border-radius: 8px;
+  align-items: center;
+  padding: 1rem;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_components_Education_module_css_1igg3k2._.single.css.map*/

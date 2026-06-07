@@ -1,0 +1,79 @@
+/* [project]/src/components/Experience.module.css [app-client] (css) */
+.Experience-module__RsmxMa__experience {
+  background-color: var(--bg-secondary);
+  padding: 6rem 10%;
+}
+
+.Experience-module__RsmxMa__title {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+
+.Experience-module__RsmxMa__timeline {
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.Experience-module__RsmxMa__job {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 2rem;
+  transition: transform .3s;
+}
+
+.Experience-module__RsmxMa__job:hover {
+  border-color: var(--accent-glow);
+  transform: translateY(-5px);
+}
+
+.Experience-module__RsmxMa__header {
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  display: flex;
+}
+
+@media (max-width: 600px) {
+  .Experience-module__RsmxMa__header {
+    flex-direction: column;
+  }
+}
+
+.Experience-module__RsmxMa__role {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.Experience-module__RsmxMa__company {
+  color: var(--accent-primary);
+  font-size: 1.125rem;
+}
+
+.Experience-module__RsmxMa__date {
+  color: var(--text-tertiary);
+  font-size: .875rem;
+}
+
+.Experience-module__RsmxMa__description {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.Experience-module__RsmxMa__description ul {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.Experience-module__RsmxMa__description li {
+  margin-bottom: .5rem;
+}
+
+/*# sourceMappingURL=src_components_Experience_module_css_1igg3k2._.single.css.map*/
